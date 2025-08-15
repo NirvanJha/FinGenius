@@ -1,0 +1,11 @@
+flask
+flask-cors
+requests
+scikit-learn
+vaderSentiment
+tensorflow
+pandas
+numpy
+matplotlib
+yfinance
+flask_socketiopip
